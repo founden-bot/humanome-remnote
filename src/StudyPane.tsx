@@ -10,6 +10,7 @@ function Viewer({ parts, language }: { parts: Part[]; language: string }) {
   const [ready, setReady] = useState(false);
   const [slow, setSlow] = useState(false);
   const [dark, setDark] = useState(false);
+  const targetOrigin = useRef(SITE);
   const seq = useRef(0);
   useEffect(() => {
     const media = window.matchMedia("(prefers-color-scheme: dark)");
@@ -20,7 +21,8 @@ function Viewer({ parts, language }: { parts: Part[]; language: string }) {
     media.addEventListener("change", update);
     const timer = setTimeout(() => setSlow(true), 9000);
     function receive(event: MessageEvent) {
-      if (event.origin === SITE && event.source === frame.current?.contentWindow && event.data?.humanomePanel === "ready") {
+      if ((event.origin === SITE || event.origin === "null") && event.source === frame.current?.contentWindow && event.data?.humanomePanel === "ready") {
+        targetOrigin.current = event.origin === "null" ? "*" : SITE;
         clearTimeout(timer);
         setReady(true);
       }
@@ -35,8 +37,8 @@ function Viewer({ parts, language }: { parts: Part[]; language: string }) {
   }, []);
   useEffect(() => {
     if (ready) frame.current?.contentWindow?.postMessage({
-      humanomeCard: panel(parts, language, dark, "remnote-1.0.1", ++seq.current)
-    }, SITE);
+      humanomeCard: panel(parts, language, dark, "remnote-1.0.2", ++seq.current)
+    }, targetOrigin.current);
   }, [ready, parts, language, dark]);
   return <div className="viewer">
     <iframe title="Humanome anatomy viewer" src={SITE + "/embed/cards"} ref={frame} referrerPolicy="no-referrer" />
