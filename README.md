@@ -2,6 +2,13 @@
 
 Find the structures in your notes on a body you can turn. Click a line about the shoulder, then switch between the scapula and humerus to see how they fit together. Pick a muscle to check its origin, insertion, action and nerve.
 
+## Install
+
+Install **3D Anatomy** by Humanome directly from the [RemNote Plugin Marketplace](https://remnote.com/plugins/humanome-anatomy):
+
+1. Open **Plugins** in RemNote (or visit `https://remnote.com/plugins/humanome-anatomy`).
+2. Search for **3D Anatomy**, click **Install**, and click **Authorize plugin**.
+
 ## Study a note
 
 1. On a computer, open the RemNote command menu and run **Open 3D Anatomy**.
