@@ -6,7 +6,7 @@
   "repoUrl": "https://github.com/founden-bot/humanome-remnote",
   "projectUrl": "https://humanome.co/remnote-3d-anatomy",
   "supportUrl": "https://github.com/founden-bot/humanome-remnote/issues",
-  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "version": { "major": 1, "minor": 0, "patch": 1 },
   "description": "See bones, muscles, vessels, nerves and organs from your notes on a 3D body beside them. Rotate the model and practice identifying the structures from your own list.",
   "enableOnMobile": false,
   "requestNative": false,

@@ -35,7 +35,7 @@ function Viewer({ parts, language }: { parts: Part[]; language: string }) {
   }, []);
   useEffect(() => {
     if (ready) frame.current?.contentWindow?.postMessage({
-      humanomeCard: panel(parts, language, dark, "remnote-1.0", ++seq.current)
+      humanomeCard: panel(parts, language, dark, "remnote-1.0.1", ++seq.current)
     }, SITE);
   }, [ready, parts, language, dark]);
   return <div className="viewer">

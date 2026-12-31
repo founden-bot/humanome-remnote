@@ -21,10 +21,10 @@ for (const name of ["index","anatomy"]) {
 for (const file of ["manifest.json","logo.svg"]) copyFileSync("public/"+file,"dist/"+file);
 copyFileSync("README.md","dist/README.md");
 copyFileSync("LICENSE","dist/LICENSE");
-copyFileSync("src/style.css","dist/App.css");
+for (const css of ["App.css", "index.css", "anatomy.css"]) copyFileSync("src/style.css", "dist/" + css);
 writeFileSync("dist/index.html", `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>3D Anatomy</title></head><body>
+<title>3D Anatomy</title><link rel="stylesheet" href="App.css"></head><body>
 <script>
 const nameOfWidget = new URLSearchParams(location.search).get("widgetName");
 if (nameOfWidget === "index" || nameOfWidget === "anatomy") {

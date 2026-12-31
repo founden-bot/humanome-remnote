@@ -2,7 +2,7 @@
   "name": "humanome-remnote",
   "description": "Review anatomy from RemNote on a 3D human body",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "scripts": {
     "check": "tsc --noEmit",
