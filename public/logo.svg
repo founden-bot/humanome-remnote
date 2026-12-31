@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none" role="img" aria-label="Humanome icon">
+  <rect width="128" height="128" rx="30" fill="#E23B4E" fill-opacity="0.1"/>
+  <!-- A hexagonal cell: the geometric building block of the body. One shape, one color. -->
+  <polygon points="64,27 95,45 95,83 64,101 33,83 33,45" fill="#E23B4E" stroke="#E23B4E" stroke-width="13" stroke-linejoin="round"/>
+</svg>

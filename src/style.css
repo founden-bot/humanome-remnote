@@ -1,0 +1,55 @@
+:root {
+  --surface: #fff;
+  --ink: #1c1c1c;
+  --muted: #595959;
+  --edge: #dedede;
+  --brand: #d32b3e;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --surface: #292929; --ink: #fafafa; --muted: #ccc; --edge: #525252; }
+}
+body.dark { --surface: #292929; --ink: #fafafa; --muted: #ccc; --edge: #525252; }
+html, body { padding: 0; margin: 0; }
+.study, .study * { box-sizing: border-box; }
+.study {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 12px;
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+.study header, .study .bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.study header { min-height: 32px; }
+.study strong { flex: 1; font-size: 15px; }
+.study h1 { font-size: 22px; line-height: 1.15; letter-spacing: -.025em; max-width: 17em; }
+.study p, .study h1 { margin: 0; }
+.study section, .study .hint { display: grid; gap: 14px; padding: 16px 3px; }
+.study h1 + p, .study .hint { margin-bottom: 6px; color: var(--muted); }
+.study button, .study textarea, .study .primary {
+  display: block;
+  background: var(--surface);
+  color: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--edge);
+  font: inherit;
+  padding: 9px;
+}
+.study textarea { resize: vertical; width: 100%; margin-top: 6px; }
+.study a { color: inherit; text-underline-offset: 3px; }
+.study button, .study .primary { cursor: pointer; font-weight: 600; min-height: 40px; }
+.study .primary { color: #fff; background: var(--brand); border-color: var(--brand); text-decoration: none; text-align: center; }
+.study button:disabled { opacity: .5; cursor: default; }
+.study :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.study .plain { border-color: transparent; padding: 4px; min-height: 32px; text-decoration: underline; text-underline-offset: 3px; }
+.study .bar, .study .small { font-size: 13px; }
+.study .bar button { padding: 4px 8px; min-height: 32px; }
+.study .bar span { margin-right: auto; }
+.study .small { color: var(--muted); }
+.study .result { flex: 1; display: flex; flex-direction: column; gap: 8px; position: relative; }
+.study .viewer { flex: 1; position: relative; min-height: 365px; border-radius: 12px; overflow: hidden; }
+.study iframe, .study .viewer div, .study .cover { position: absolute; inset: 0; border: 0; width: 100%; height: 100%; }
+.study .viewer div, .study .cover { display: grid; align-content: center; text-align: center; background: var(--surface); }
