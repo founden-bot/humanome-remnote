@@ -40,3 +40,11 @@ This is an independent study aid by Humanome. For a missing term or an issue, [t
 With Node.js 22.12 or later, npm and zip installed, run `npm ci` and `npm run package`. This checks the types, runs the tests, validates the manifest and creates `PluginZip.zip` from the contents of `dist`.
 
 The plugin code uses the [MIT license](LICENSE). The online 3D viewer, models, diagrams and slides remain separate from this repository.
+
+## Spring 2027 Study Resources, Open Datasets & 3D Packs
+
+- **Spring 2027 A&P, Nursing & Pre-Med Buyer Guide:** https://humanome.co/spring-2027-anatomy-guide
+- **Open CC BY-SA 4.0 Anatomy CSV Dataset (171 muscles, 206 bones, 12 cranial nerves, 12 lab modules):** https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/tag/v2027.11-spring-3d-anatomy-open-dataset
+- **Humanome MCP Server for Claude, Cursor & Gemini CLI (`humanome-mcp@1.0.5`):** `npx -y humanome-mcp` | `https://humanome.co/mcp`
+- **Spring 2027 Combined Exam Bundle ($14.99 on itch.io):** https://itch.io/s/255699/spring-2027-anatomy-nursing-exam-bundle-ap-teas-hesi
+- **12-Model 3D Clinical Organs & Joints Pack ($29) & Complete 5-Pack 3D Bundle ($59, save $68):** https://humanome.co/anatomy-models/3d-pack | https://humanome.gumroad.com/l/complete-3d-anatomy-bundle | https://itch.io/s/255698/complete-3d-anatomy-creator-educator-bundle-5-packs
